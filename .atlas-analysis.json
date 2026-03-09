@@ -1,0 +1,185 @@
+{
+  "projectType": "saas",
+  "projectName": "The Hundred",
+  "projectDescription": "Guild management platform for Albion Online with member tracking, CTA events, attendance points, and team composition tools.",
+  "theme": "aspen",
+  "primaryColor": "#dbd1a5",
+  "lightColor": "#878785",
+  "darkColor": "#191812",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/member-management",
+              "features/cta-events",
+              "features/attendance-ranking",
+              "features/team-compositions",
+              "features/battle-analytics",
+              "features/discord-integration"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/overview",
+              "deployment/web-vercel",
+              "deployment/api-railway",
+              "deployment/bot-docker",
+              "deployment/environment-variables"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/setup",
+              "development/monorepo-structure",
+              "development/database",
+              "development/domain-model"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/discord-oauth",
+              "api/auth/sessions"
+            ]
+          },
+          {
+            "group": "Public Endpoints",
+            "pages": [
+              "api/public/slots",
+              "api/public/performance",
+              "api/public/invites"
+            ]
+          },
+          {
+            "group": "Member Endpoints",
+            "pages": [
+              "api/members/list",
+              "api/members/update-status",
+              "api/members/manage"
+            ]
+          },
+          {
+            "group": "CTA Endpoints",
+            "pages": [
+              "api/cta/list",
+              "api/cta/create",
+              "api/cta/manage"
+            ]
+          },
+          {
+            "group": "Composition Endpoints",
+            "pages": [
+              "api/comps/list",
+              "api/comps/save",
+              "api/comps/builds"
+            ]
+          },
+          {
+            "group": "Analytics Endpoints",
+            "pages": [
+              "api/analytics/ranking",
+              "api/analytics/battles"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Discord Bot",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "bot/introduction",
+              "bot/setup",
+              "bot/configuration"
+            ]
+          },
+          {
+            "group": "Commands",
+            "pages": [
+              "bot/commands/slots",
+              "bot/commands/recruit",
+              "bot/commands/syncmember"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "bot/features/recruitment-tickets",
+              "bot/features/role-sync",
+              "bot/features/notifications"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Discord OAuth authentication",
+    "Member recruitment workflow",
+    "CTA event management",
+    "Attendance tracking with points system",
+    "Guild ranking leaderboard",
+    "Team composition builder",
+    "Battle analytics integration",
+    "Discord bot with auto role sync",
+    "Multi-party composition editor",
+    "Council task management"
+  ],
+  "publicApiSurface": [
+    "GET /health",
+    "GET /auth/discord/start",
+    "GET /auth/discord/callback",
+    "GET /me",
+    "POST /register",
+    "GET /public/slots",
+    "GET /public/performance",
+    "GET /public/invites/validate",
+    "GET /members",
+    "POST /members/{id}/status",
+    "POST /members/{id}/bomb-group",
+    "POST /members/{id}/kick",
+    "GET /ctas",
+    "POST /ctas",
+    "POST /ctas/{id}/finalize",
+    "POST /ctas/{id}/cancel",
+    "POST /ctas/{id}/slots",
+    "GET /ranking",
+    "GET /comps",
+    "POST /comps",
+    "DELETE /comps/{id}",
+    "GET /builds",
+    "POST /builds",
+    "DELETE /builds/{id}",
+    "GET /battles",
+    "GET /battles/{id}",
+    "GET /council/members",
+    "GET /council/tasks",
+    "POST /council/tasks",
+    "POST /council/tasks/{id}",
+    "POST /council/tasks/{id}/status",
+    "DELETE /council/tasks/{id}",
+    "/slots (Discord bot command)",
+    "/recruit (Discord bot command)",
+    "/syncmember (Discord bot command)"
+  ]
+}
